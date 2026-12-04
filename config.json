@@ -1,0 +1,5 @@
+{
+  "archive_file": "data/tickets.parquet",
+  "departments_file": "data/departments.csv",
+  "reports_file": "data/reports.json"
+}

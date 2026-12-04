@@ -1,0 +1,34 @@
+[project]
+name = "hephaestus"
+version = "1.0.0"
+description = "Project Hephaestus: a city fix-it desk with SLA analytics, Plotly dashboard, and NumPy similarity search (ELTE Python course end-term project, 2026/27/1)."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.135.0",
+    "numpy>=2.3",
+    "pandas>=3.0",
+    "plotly>=6.0",
+    "pyarrow>=21.0",
+    "pydantic>=2.12.0",
+    "uvicorn[standard]>=0.42.0",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.28.0",
+    "httpx2>=2.16.0",
+    "ipykernel>=7.4.0",
+    "jupyterlab>=4.6.6",
+    "pandas-stubs>=3.1.0.261029",
+    "pyright>=1.1.414",
+    "pytest>=9.0.0",
+    "ruff>=0.17.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.pyright]
+exclude = ["**/.*", "**/__pycache__"]
